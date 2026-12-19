@@ -37,4 +37,4 @@ Thumbs.db
 venv/
 __pycache__/
 node_modules/
-shiftlog
+/shiftlog

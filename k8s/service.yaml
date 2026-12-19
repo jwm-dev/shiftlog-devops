@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: shiftlog
+spec:
+  type: ClusterIP
+  selector:
+    app: shiftlog
+  ports:
+    - port: 80
+      targetPort: http
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: redis
+spec:
+  type: ClusterIP
+  selector:
+    app: redis
+  ports:
+    - port: 6379
+      targetPort: redis
