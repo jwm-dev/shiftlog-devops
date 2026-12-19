@@ -1,7 +1,5 @@
 **
 !go.mod
 !go.sum
-!app/
-!app/**/
 !app/**/*.go
 **/*_test.go
